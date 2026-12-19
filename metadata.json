@@ -1,0 +1,6 @@
+{
+  "name": "CampusSphere",
+  "description": "A Smarter Food Experience for India's College Campuses — real-time dining, BudgetBite AI, CrowdCrave group deals, CampusPods live GPS delivery, and CampusFeast event catering.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
